@@ -1,0 +1,13 @@
+{
+  "name": "corpovideo",
+  "description": "Videos corporativos y comerciales de un producto de software con Remotion: capturas reales, voces y música.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Marcos Reyes",
+    "url": "https://github.com/AstronautMarkus"
+  },
+  "homepage": "https://github.com/AstronautMarkus/corpovideo",
+  "repository": "https://github.com/AstronautMarkus/corpovideo",
+  "license": "MIT",
+  "keywords": ["claude-code", "claude-skills", "remotion", "video", "playwright", "voiceover"]
+}

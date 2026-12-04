@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "corpovideo",
+  "description": "Videos corporativos y comerciales de un producto de software con Remotion: capturas reales, voces y música",
+  "owner": {
+    "name": "Marcos Reyes",
+    "url": "https://github.com/AstronautMarkus"
+  },
+  "plugins": [
+    {
+      "name": "corpovideo",
+      "description": "Skill que arma videos corporativos, comerciales y demos de un producto de software: capturas reales con Playwright, locución (voces temporales y luego voces IA), música que baja sola bajo la voz y render en Remotion.",
+      "source": "./",
+      "category": "design",
+      "homepage": "https://github.com/AstronautMarkus/corpovideo"
+    }
+  ]
+}
