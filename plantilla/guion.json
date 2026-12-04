@@ -1,0 +1,41 @@
+{
+  "titulo": "Acme: video para directores",
+  "fps": 30,
+  "ancho": 1920,
+  "alto": 1080,
+  "vozTemporal": "Paulina",
+  "marca": {
+    "logo": "marca/logo.png",
+    "fondo": "#0f172a",
+    "texto": "#ffffff",
+    "acento": "#38bdf8"
+  },
+  "musica": { "archivo": "musica.mp3", "volumen": 0.22, "bajoVoz": 0.07 },
+  "escenas": [
+    {
+      "id": "01-apertura",
+      "tipo": "logo",
+      "texto": "Dirigir un colegio es tomar decisiones todos los días.",
+      "rotulo": "Acme"
+    },
+    {
+      "id": "02-panel",
+      "texto": "Con Acme ves el estado de tu establecimiento en una sola pantalla.",
+      "capturas": ["capturas/panel.png"],
+      "rotulo": "Panel de dirección"
+    },
+    {
+      "id": "03-acciones",
+      "texto": "Y sabes qué hacer esta semana, con un plan de acción claro.",
+      "capturas": ["capturas/acciones.png", "capturas/acciones-detalle.png"],
+      "rotulo": "Plan de acción"
+    },
+    {
+      "id": "04-cierre",
+      "tipo": "logo",
+      "texto": "",
+      "rotulo": "acme.cl",
+      "segundos": 3
+    }
+  ]
+}

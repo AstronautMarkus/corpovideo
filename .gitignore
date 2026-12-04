@@ -1,0 +1,4 @@
+node_modules/
+out/
+.sesion.json
+.DS_Store
